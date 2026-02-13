@@ -1,41 +1,18 @@
 package tests;
 
-import org.openqa.selenium.WebDriver;
-import org.openqa.selenium.chrome.ChromeDriver;
-import org.testng.annotations.AfterMethod;
-import org.testng.annotations.BeforeMethod;
+import base.BaseTest;
+import org.testng.Assert;
 import org.testng.annotations.Test;
-import org.openqa.selenium.By;
 
-public class FirstTest {
-
-    private WebDriver driver;
-
-    @BeforeMethod
-    public void setUp() {
-        driver = new ChromeDriver();
-        driver.manage().window().maximize();
-        driver.get("https://www.rockmark.hr");
-
-        try {
-            driver.findElement(By.xpath("//*[contains(text(),'Slažem se')]")).click();
-        } catch (Exception ignored) {
-
-        }
-
-    }
+public class FirstTest extends BaseTest {
 
     @Test
     public void openHomePage() throws InterruptedException {
-        String title = driver.getTitle();
-        System.out.println("Title: " + title);
-        Thread.sleep(5000);
-    }
+        driver.get("https://www.rockmark.hr");
+        acceptCookiesIfPresent();
 
-    @AfterMethod
-    public void tearDown() {
-        if (driver != null) {
-            driver.quit();
-        }
+        Assert.assertFalse(driver.getTitle().isEmpty(), "Title is empty");
+
+        Thread.sleep(5000);
     }
 }
