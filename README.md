@@ -66,7 +66,9 @@ Open the project in IntelliJ IDEA and allow Maven to download dependencies.
 
 Navigate to project root folder and run:
 
+```sh
 mvn test
+```
 
 ---
 
@@ -78,7 +80,22 @@ mvn test
 - **Product open test**: open a product from search results
 - **Cart test**: add an item to cart from search results and increase quantity
 
+---
 
+## Test Report
+
+After running the tests with Maven:
+
+```sh
+mvn clean test
+```
+
+You can find the HTML report at target/surefire-reports/index.html
+
+The report shows:
+* executed test suites
+* pass/fail status
+* details
 
 ---
 
