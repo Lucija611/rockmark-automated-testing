@@ -48,7 +48,9 @@ ChromeDriver is handled automatically by Selenium Manager.
 
 Clone the repository:
 
+```sh
 git clone https://github.com/Lucija611/rockmark-automated-testing.git
+```
 
 Open the project in IntelliJ IDEA and allow Maven to download dependencies.
 
