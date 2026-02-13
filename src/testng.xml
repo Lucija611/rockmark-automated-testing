@@ -6,6 +6,7 @@
             <class name="tests.SearchTests"/>
             <class name="tests.OpenProductTest"/>
             <class name="tests.CategoryTest"/>
+            <class name="tests.CartTest"/>
         </classes>
     </test>
 </suite>
