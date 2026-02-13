@@ -4,6 +4,7 @@
         <classes>
             <class name="tests.FirstTest"/>
             <class name="tests.SearchTests"/>
+            <class name="tests.OpenProductTest"/>
         </classes>
     </test>
 </suite>
