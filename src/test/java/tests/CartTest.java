@@ -17,6 +17,9 @@ public class CartTest extends BaseTest {
         home.open();
         acceptCookiesIfPresent();
         home.searchFor("u2");
+        Thread.sleep(2000);
+        acceptCookiesIfPresent();
+        Thread.sleep(2000);
         WebElement addToCart = driver.findElements(By.cssSelector(
                 "a.add_to_cart_button, a.ajax_add_to_cart, a[href*='add-to-cart=']"
         )).get(0);
